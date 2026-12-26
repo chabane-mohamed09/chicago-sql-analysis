@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicago Data Analysis — SQL Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+    header h1 { font-size: 2.2rem; color: var(--accent); margin-bottom: 0.5rem; }
+    header p { color: var(--muted); font-size: 1.05rem; }
+    .badges { margin-top: 1rem; display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; }
+    .badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1.25rem;
+      background: var(--accent);
+      color: #0f172a;
+      padding: 0.6rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { color: var(--accent); margin-bottom: 1rem; font-size: 1.35rem; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .stat-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .stat-box .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
+    .stat-box .label { color: var(--muted); font-size: 0.9rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.95rem; }
+    th, td {
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    th { color: var(--accent); background: rgba(15, 23, 42, 0.6); }
+    ul { padding-left: 1.25rem; color: var(--text); }
+    li { margin-bottom: 0.4rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Chicago Data Analysis (SQL)</h1>
+      <p>Data Cleaning & Relational SQL Analysis on Crime, Public Schools, and Census Datasets</p>
+      <div class="badges">
+        <span class="badge">MySQL Workbench</span>
+        <span class="badge">Data Cleaning</span>
+        <span class="badge">16 SQL Queries</span>
+        <span class="badge">chabane-mohamed09</span>
+      </div>
+      <a class="btn" href="https://github.com/chabane-mohamed09/chicago-sql-analysis" target="_blank">View Repository on GitHub</a>
+    </header>
+
+    <section>
+      <h2>Key Highlights (MySQL Results)</h2>
+      <div class="stats">
+        <div class="stat-box">
+          <div class="num">353</div>
+          <div class="label">Crimes Analyzed</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">108</div>
+          <div class="label">Arrests Recorded</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">50.15</div>
+          <div class="label">Avg. School Safety Score</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">77</div>
+          <div class="label">Chicago Community Areas</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Top 10 Community Areas by Crime Count</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Community Area</th>
+            <th>Crime Count</th>
+            <th>Per Capita Income ($)</th>
+            <th>Avg. Safety Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Austin</td><td>26</td><td>15,957</td><td>39.63</td></tr>
+          <tr><td>Humboldt park</td><td>14</td><td>13,781</td><td>42.75</td></tr>
+          <tr><td>Englewood</td><td>13</td><td>11,888</td><td>34.36</td></tr>
+          <tr><td>Near North Side</td><td>12</td><td>88,669</td><td>61.00</td></tr>
+          <tr><td>Near West Side</td><td>12</td><td>44,689</td><td>49.00</td></tr>
+          <tr><td>West Town</td><td>11</td><td>43,198</td><td>63.77</td></tr>
+          <tr><td>Chicago Lawn</td><td>10</td><td>13,231</td><td>30.00</td></tr>
+          <tr><td>Brighton Park</td><td>9</td><td>13,089</td><td>49.00</td></tr>
+          <tr><td>West Englewood</td><td>9</td><td>11,317</td><td>30.82</td></tr>
+          <tr><td>Greater Grand Crossing</td><td>9</td><td>17,285</td><td>35.57</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Project Takeaways</h2>
+      <ul>
+        <li><strong>Income & School Safety:</strong> Higher-income areas such as Near North Side ($88,669) and West Town ($43,198) maintained high average school safety scores (61.00 and 63.77) despite recording 11–12 crimes.</li>
+        <li><strong>Crime Concentration:</strong> Austin recorded the highest number of crimes (26) and the largest cluster of schools with safety scores below 40.</li>
+        <li><strong>Data Cleaning:</strong> Standardized column names, removed <code>NDA</code> placeholders and the summary <code>CHICAGO</code> row from Census data, enabling all 16 SQL queries to run cleanly with 100% area-ID matching in MySQL.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Created by <a href="https://github.com/chabane-mohamed09" target="_blank">chabane-mohamed09</a> • Chicago SQL Analysis Portfolio</p>
+    </footer>
+  </div>
+</body>
+</html>
