@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chicago Data Analysis — SQL Portfolio | Chabane Mohamed</title>
+  <title>Chicago Data Analysis — SQL & NoSQL Portfolio | Chabane Mohamed</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     :root {
@@ -178,6 +178,56 @@
       color: var(--accent-dark);
     }
 
+    /* Portfolio Projects Grid (MongoDB & Neo4j) */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.15rem;
+      margin-top: 0.75rem;
+    }
+    .project-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .project-card h3 {
+      color: var(--text);
+      font-size: 1.12rem;
+      margin-bottom: 0.5rem;
+    }
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 0.95rem;
+    }
+    .project-card .badges {
+      justify-content: flex-start;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+    .project-card .badge {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.65rem;
+    }
+    .project-links {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .project-links .btn {
+      padding: 0.5rem 0.95rem;
+      font-size: 0.85rem;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -280,8 +330,54 @@
       </ul>
     </section>
 
+    <section>
+      <h2>More Database Projects (NoSQL)</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div>
+            <h3>MongoDB Products Analysis</h3>
+            <p>
+              NoSQL document database project cleaning product datasets and executing multi-step
+              analytical queries, filtering, and aggregations using <strong>MongoDB Compass</strong>
+              and <strong>mongosh</strong>.
+            </p>
+            <div class="badges">
+              <span class="badge">MongoDB</span>
+              <span class="badge">NoSQL</span>
+              <span class="badge">mongosh</span>
+              <span class="badge">JSON</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="btn btn-primary" href="https://github.com/chabane-mohamed09/mongodb-products-analysis" target="_blank">View GitHub Repo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <h3>Neo4j Northwind Graph Analysis</h3>
+            <p>
+              Graph database modeling transforming the <strong>Northwind</strong> dataset (11 CSV files)
+              into a unified property graph with <strong>Neo4j Desktop 2.4.1</strong> and <strong>Cypher</strong>.
+              Covers CRUD operations, filtering, pagination, aggregations, and multi-hop pattern matching.
+            </p>
+            <div class="badges">
+              <span class="badge">Neo4j</span>
+              <span class="badge">Cypher</span>
+              <span class="badge">Graph DB</span>
+              <span class="badge">Northwind</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="btn btn-primary" href="https://github.com/chabane-mohamed09/neo4j-northwind-analysis" target="_blank">View GitHub Repo</a>
+            <a class="btn btn-outline" href="https://github.com/chabane-mohamed09/neo4j-northwind-analysis/blob/main/neo4j_northwind_analysis_report.md" target="_blank">Read Report</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer>
-      <p>Created by <a href="https://github.com/chabane-mohamed09" target="_blank">Chabane Mohamed (chabane-mohamed09)</a> • ENSSEA • Chicago SQL Analysis Portfolio</p>
+      <p>Created by <a href="https://github.com/chabane-mohamed09" target="_blank">Chabane Mohamed (chabane-mohamed09)</a> • ENSSEA • Data Analysis Portfolio</p>
     </footer>
   </div>
 
